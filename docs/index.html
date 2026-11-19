@@ -83,6 +83,22 @@
       </ol>
     </section>
 
+    <section>
+      <h2>Kết quả mô phỏng CloudSim Plus</h2>
+      <table>
+        <thead>
+          <tr><th>Lần chạy</th><th>Thay đổi so với baseline</th><th>Thời điểm cloudlet cuối hoàn tất</th><th>Kết quả</th></tr>
+        </thead>
+        <tbody>
+          <tr><th>0</th><td>Giữ nguyên cấu hình</td><td>20.1 giây</td><td>4/4 cloudlet thành công</td></tr>
+          <tr><th>1</th><td>Nhân đôi VMS: 2 → 4</td><td>45.6 giây</td><td>4/4 cloudlet thành công; VM 2 và 3 không đặt được vì host 8 lõi không đủ chỗ cho 4 VM, mỗi VM 4 lõi.</td></tr>
+          <tr><th>2</th><td>Nhân đôi CLOUDLETS: 4 → 8</td><td>Không hoàn tất đủ 8; cloudlet cuối trong danh sách hoàn tất ở 40.1 giây</td><td>Chỉ 4/8 cloudlet hoàn tất trước khi mô phỏng dừng; log báo VM bị hủy khi còn cloudlet chạy/chờ.</td></tr>
+          <tr><th>3</th><td>Đổi sang CloudletSchedulerSpaceShared</td><td>20.1 giây</td><td>4/4 cloudlet thành công</td></tr>
+        </tbody>
+      </table>
+      <p class="small">Ghi chú: mã ví dụ hiện tại đặt tên số lõi là HOST_CORES và VM_CORES. Kết quả được chạy với CloudSim Plus 9.0.0-SNAPSHOT trên JDK 25; mỗi biến thể được build lại trước khi chạy.</p>
+    </section>
+
     <div class="small">Nội dung trong ngoặc vuông là phần sinh viên cần thay bằng dữ liệu thực tế của mình trước khi nộp bài.</div>
   </main>
 </body>
